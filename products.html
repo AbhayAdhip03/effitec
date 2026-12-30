@@ -3,107 +3,602 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Products | Effitech Equipment</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>Our Products | Effitech Equipments Trading L.L.C</title>
+    <meta name="description" content="Explore mechanical, electrical, instrumentation, analytical, fire & gas safety, and specialised engineering products supplied by Effitech Equipments Trading L.L.C.">
+    <link rel="icon" type="image/png" href="images/Logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Lora:ital,wght@0,400;1,400&family=Raleway:wght@700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav class="container">
-            <a href="index.html" class="logo">
-    <img src="images/Logo.png" alt="Effitech Equipment Logo">
-    <span>EFFITECH EQUIPMENTS TRADING L.L.C</span>
-</a>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="industry.html">Industries</a></li>
-                <li><a href="products.html">Our Products</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Effitech Equipments Home">
+                <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                <span class="brand-text">
+                    <span class="brand-name">Effitech Equipments</span>
+                    <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="industry.html">Industries</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-brass btn-sm">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
     </header>
 
+    <div class="mobile-nav" aria-label="Mobile Navigation">
+        <ul>
+            <li><a href="index.html">Home <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="about.html">About Us <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="industry.html">Industries <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="products.html" class="active">Products <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="contact.html">Contact <i class="fas fa-arrow-right"></i></a></li>
+        </ul>
+        <div class="mobile-nav-meta">
+            <span><a href="tel:0097148259906">0097148259906</a></span>
+            <span><a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a></span>
+            <span>DIP, Dubai, UAE</span>
+        </div>
+    </div>
+
     <main>
-        <section class="page-hero" id="products-hero">
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <h1>Our Products</h1>
-                <p class="hero-subtitle">A gallery of our engineered solutions</p>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <img src="images/industry-bg.jpg" alt="Industrial engineering systems showcase">
+            </div>
+            <div class="page-hero-scrim"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="sep">/</span>
+                    <span>Our Products</span>
+                </div>
+                <h1>Engineered <span class="text-gradient">Products</span></h1>
+                <p>A curated portfolio of certified mechanical, electrical, instrumentation, fire &amp; gas safety, and specialised industrial solutions sourced from trusted OEMs.</p>
             </div>
         </section>
 
-        <section class="products-section">
+        <!-- Sticky Category Filter Bar -->
+        <div class="filter-bar">
+            <div class="container filter-pills" role="tablist" aria-label="Filter product categories">
+                <button class="filter-pill active" data-filter="all" type="button">All Categories</button>
+                <button class="filter-pill" data-filter="mechanical" type="button">Mechanical (6)</button>
+                <button class="filter-pill" data-filter="electrical" type="button">Electrical (8)</button>
+                <button class="filter-pill" data-filter="instrumentation" type="button">Instrumentation (12)</button>
+                <button class="filter-pill" data-filter="safety" type="button">Fire &amp; Gas (3)</button>
+                <button class="filter-pill" data-filter="specialised" type="button">Specialised (2)</button>
+            </div>
+        </div>
+
+        <section class="section section-light">
             <div class="container">
 
-                <div class="product-category-section">
-                    <h2 class="category-title">Mechanical Products</h2>
-                    <div class="product-gallery-grid">
-                        <a href="images/Memoryseal-UB-ball.png" target="_blank"><img src="images/Memoryseal-UB-ball.png" alt="Electrical Product 1"></a>
-                        <a href="images/Fittings-Img.png" target="_blank"><img src="images/Fittings-Img.png" alt="Electrical Product 1"></a>
-                        <a href="images/Valve.jpg" target="_blank"><img src="images/Valve.jpg" alt="Electrical Product 1"></a>
-                        <a href="images/ControlValves.jpg" target="_blank"><img src="images/ControlValves.jpg" alt="Electrical Product 1"></a>
-
+                <!-- 01. Mechanical (6 items, 3-column grid) -->
+                <div class="product-group" data-category="mechanical">
+                    <div class="product-group-head reveal">
+                        <div>
+                            <span class="eyebrow">Category // 01</span>
+                            <h2>Mechanical Products</h2>
+                        </div>
+                        <span class="product-count">06 Items</span>
                     </div>
-                </div>
 
-                <div class="product-category-section">
-                    <h2 class="category-title">Electrical Products</h2>
-                    <div class="product-gallery-grid">
-                        <a href="images/unnamed.png" target="_blank"><img src="images/unnamed.png" alt="Electrical Product 1"></a>
-                        <a href="images/EJB-4-operatori.png" target="_blank"><img src="images/EJB-4-operatori.png" alt="Electrical Product 1"></a>
-                        <a href="images/Switchgear-PNG-Photos.png" target="_blank"><img src="images/Switchgear-PNG-Photos.png" alt="Electrical Product 1"></a>
-                        <a href="images/Cables&Gland.jpg" target="_blank"><img src="images/Cables&Gland.jpg" alt="Electrical Product 1"></a>
-
-                    </div>
-                </div>
-
-                <div class="product-category-section">
-                    <h2 class="category-title">Instrumentation Products</h2>
-                    <div class="product-gallery-grid">
-                        <a href="images/oil-in-water-analyzer-500x400.png" target="_blank"><img src="images/oil-in-water-analyzer-500x400.png" alt="inst Product 1"></a>
-                        <a href="images/TransmitterFinal.png" target="_blank"><img src="images/TransmitterFinal.png" alt="inst Product 1"></a>
-                        <a href="images/NEWFLOW-M-MAGNETIC-LEVEL-GAUGE.png" target="_blank"><img src="images/NEWFLOW-M-MAGNETIC-LEVEL-GAUGE.png" alt="inst Product 1"></a>
-                        <a href="images/oleumtech-hefm-electromagnetic-flow-meter.png" target="_blank"><img src="images/oleumtech-hefm-electromagnetic-flow-meter.png" alt="inst Product 1"></a>
-                    </div>
-                </div>
-
-                <div class="product-category-section">
-                    <h2 class="category-title">Specialised Products</h2>
-                    <div class="product-grid">
-                        <div class="product-card">
-                            <div class="product-image"><img src="images/Screenshot 2025-08-26 at 2.46.04 AM.png" alt="NiCore BMS"></div>
-                            <div class="product-content">
-                                <h3>NiCore BMS</h3>
-                                <p>Advanced Battery Management System for optimizing performance and safety.</p>
-
+                    <div class="product-gallery-grid grid-3">
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="MemorySeal UB Ball Valve">
+                                <img src="images/product-memoryseal-ball-valve.png" alt="MemorySeal UB Ball Valve">
+                                <div class="product-fallback"><i class="fas fa-cog"></i><span>Mechanical</span></div>
                             </div>
-                        </div>
-                        <div class="product-card">
-                            <div class="product-image"><img src="images/omni.jpeg" alt="omni power"></div>
-                            <div class="product-content">
-                                <h3>Omni Power</h3>
-                                <p>Versatile power solutions for critical industrial and commercial applications.</p>
-              
+                            <div class="product-meta">
+                                <span class="product-name">MemorySeal UB Ball Valve</span>
+                                <span class="product-cat-tag">Mech</span>
                             </div>
-                        </div>
-                        </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Industrial Fittings">
+                                <img src="images/product-fittings.png" alt="Industrial Fittings">
+                                <div class="product-fallback"><i class="fas fa-wrench"></i><span>Mechanical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Industrial Fittings</span>
+                                <span class="product-cat-tag">Mech</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Process Valves">
+                                <img src="images/product-process-valve.jpg" alt="Process Valves">
+                                <div class="product-fallback"><i class="fas fa-tint"></i><span>Mechanical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Process Valves</span>
+                                <span class="product-cat-tag">Mech</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Control Valves">
+                                <img src="images/product-control-valves.jpg" alt="Control Valves">
+                                <div class="product-fallback"><i class="fas fa-sliders-h"></i><span>Mechanical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Control Valves</span>
+                                <span class="product-cat-tag">Mech</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Pressure Safety Valves (PSV)">
+                                <img src="images/product-psv.jpg" alt="Pressure Safety Valves">
+                                <div class="product-fallback"><i class="fas fa-shield-alt"></i><span>Mechanical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Pressure Safety Valves</span>
+                                <span class="product-cat-tag">PSV</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Pressure Regulators">
+                                <img src="images/product-pressure-regulator.jpg" alt="Pressure Regulators">
+                                <div class="product-fallback"><i class="fas fa-tachometer-alt"></i><span>Mechanical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Pressure Regulators</span>
+                                <span class="product-cat-tag">Mech</span>
+                            </div>
+                        </article>
+                    </div>
                 </div>
 
+                <!-- 02. Electrical (8 items, 4-column grid) -->
+                <div class="product-group" data-category="electrical">
+                    <div class="product-group-head reveal">
+                        <div>
+                            <span class="eyebrow">Category // 02</span>
+                            <h2>Electrical Products</h2>
+                        </div>
+                        <span class="product-count">08 Items</span>
+                    </div>
+
+                    <div class="product-gallery-grid">
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Power Transformer">
+                                <img src="images/power-transformer.png" alt="Industrial Power Transformer">
+                                <div class="product-fallback"><i class="fas fa-bolt"></i><span>Electrical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Power Transformer</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="EJB-4 Explosion-Proof Enclosure">
+                                <img src="images/product-ejb4-enclosure.png" alt="EJB-4 Explosion-Proof Enclosure">
+                                <div class="product-fallback"><i class="fas fa-shield-alt"></i><span>ATEX / IECEx</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">EJB-4 Enclosure</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Switchgear Systems">
+                                <img src="images/product-switchgear.png" alt="Switchgear Systems">
+                                <div class="product-fallback"><i class="fas fa-plug"></i><span>Power</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Switchgear Systems</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-3">
+                            <div class="product-media product-media-light" data-title="Junction Boxes">
+                                <img src="images/product-junction-box.jpg" alt="Industrial Junction Boxes">
+                                <div class="product-fallback"><i class="fas fa-box"></i><span>Electrical</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Junction Boxes</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Tray & Control Cables">
+                                <img src="images/product-tray-cable.webp" alt="Belden Tray TC Cables">
+                                <div class="product-fallback"><i class="fas fa-project-diagram"></i><span>Cabling</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Tray &amp; Control Cables</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Cables & Glands">
+                                <img src="images/product-cables-glands.jpg" alt="Cables & Glands">
+                                <div class="product-fallback"><i class="fas fa-project-diagram"></i><span>Cabling</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Cables &amp; Glands</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Industrial Cable Glands">
+                                <img src="images/product-cable-gland.jpg" alt="Industrial Cable Glands">
+                                <div class="product-fallback"><i class="fas fa-link"></i><span>Cabling</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Cable Glands</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-3">
+                            <div class="product-media product-media-light" data-title="Cable Trays">
+                                <img src="images/product-cable-tray.jpg" alt="Industrial Cable Trays">
+                                <div class="product-fallback"><i class="fas fa-bars"></i><span>Support</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Cable Trays</span>
+                                <span class="product-cat-tag">Elec</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 03. Instrumentation & Analytical (12 items, 4-column grid) -->
+                <div class="product-group" data-category="instrumentation">
+                    <div class="product-group-head reveal">
+                        <div>
+                            <span class="eyebrow">Category // 03</span>
+                            <h2>Instrumentation &amp; Analytical</h2>
+                        </div>
+                        <span class="product-count">12 Items</span>
+                    </div>
+
+                    <div class="product-gallery-grid">
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Process Transmitters">
+                                <img src="images/product-process-transmitter.png" alt="Process Transmitters and HART Communicator">
+                                <div class="product-fallback"><i class="fas fa-broadcast-tower"></i><span>Signal</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Process Transmitters</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Magnetic Level Gauge">
+                                <img src="images/product-magnetic-level-gauge.png" alt="Newflow Magnetic Level Gauge">
+                                <div class="product-fallback"><i class="fas fa-tachometer-alt"></i><span>Level</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Magnetic Level Gauge</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Electromagnetic Flow Meter">
+                                <img src="images/product-flow-meter.png" alt="OleumTech Electromagnetic Flow Meter">
+                                <div class="product-fallback"><i class="fas fa-wave-square"></i><span>Flow</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Electromagnetic Flow Meter</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-3">
+                            <div class="product-media product-media-light" data-title="Oil-in-Water Analyzer">
+                                <img src="images/product-oil-in-water-analyzer.png" alt="Oil-in-Water Analyzer">
+                                <div class="product-fallback"><i class="fas fa-vial"></i><span>Analysis</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Oil-in-Water Analyzer</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Flow Measuring Instruments">
+                                <img src="images/product-flow-instruments.jpg" alt="Flow Measuring Instruments">
+                                <div class="product-fallback"><i class="fas fa-wave-square"></i><span>Flow</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Flow Instruments</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Level Gauges">
+                                <img src="images/product-level-gauges.jpg" alt="Industrial Level Gauges">
+                                <div class="product-fallback"><i class="fas fa-ruler-vertical"></i><span>Level</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Level Gauges</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Pressure Gauges">
+                                <img src="images/product-pressure-gauges.jpg" alt="Industrial Pressure Gauges">
+                                <div class="product-fallback"><i class="fas fa-tachometer-alt"></i><span>Pressure</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Pressure Gauges</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-3">
+                            <div class="product-media product-media-light" data-title="Temperature Transmitters">
+                                <img src="images/product-temperature-transmitter.jpg" alt="Temperature Transmitters">
+                                <div class="product-fallback"><i class="fas fa-thermometer-half"></i><span>Temp</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Temperature Transmitters</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Process Control Systems">
+                                <img src="images/product-process-control.jpg" alt="Process Control Systems">
+                                <div class="product-fallback"><i class="fas fa-sliders-h"></i><span>Control</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Process Control</span>
+                                <span class="product-cat-tag">Inst</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Gas Analyzers">
+                                <img src="images/product-gas-analyzer.jpg" alt="Inline Gas Analyzer">
+                                <div class="product-fallback"><i class="fas fa-flask"></i><span>Analysis</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Gas Analyzers</span>
+                                <span class="product-cat-tag">Analyt</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Liquid Analyzers">
+                                <img src="images/product-liquid-analyzer.jpg" alt="Liquid Analyzer">
+                                <div class="product-fallback"><i class="fas fa-vial"></i><span>Analysis</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Liquid Analyzers</span>
+                                <span class="product-cat-tag">Analyt</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-3">
+                            <div class="product-media product-media-light" data-title="Analytical Accessories">
+                                <img src="images/product-analytical-accessories.jpg" alt="Analytical Accessories">
+                                <div class="product-fallback"><i class="fas fa-tools"></i><span>Analysis</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Analytical Accessories</span>
+                                <span class="product-cat-tag">Analyt</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 04. Fire & Gas Safety (3 items, 3-column grid) -->
+                <div class="product-group" data-category="safety">
+                    <div class="product-group-head reveal">
+                        <div>
+                            <span class="eyebrow">Category // 04</span>
+                            <h2>Fire &amp; Gas Safety</h2>
+                        </div>
+                        <span class="product-count">03 Items</span>
+                    </div>
+
+                    <div class="product-gallery-grid grid-3">
+                        <article class="product-tile reveal">
+                            <div class="product-media product-media-light" data-title="Fire & Gas Equipment">
+                                <img src="images/product-fire-gas.jpg" alt="Fire and Gas Safety Equipment">
+                                <div class="product-fallback"><i class="fas fa-fire-extinguisher"></i><span>Safety</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Fire &amp; Gas Equipment</span>
+                                <span class="product-cat-tag">Safety</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-1">
+                            <div class="product-media product-media-light" data-title="Flame Detectors">
+                                <img src="images/product-flame-detector.jpg" alt="Industrial Flame Detectors">
+                                <div class="product-fallback"><i class="fas fa-fire"></i><span>Safety</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Flame Detectors</span>
+                                <span class="product-cat-tag">Safety</span>
+                            </div>
+                        </article>
+
+                        <article class="product-tile reveal reveal-delay-2">
+                            <div class="product-media product-media-light" data-title="Hydrocarbon Detectors">
+                                <img src="images/product-hydrocarbon-detector.jpg" alt="Hydrocarbon Gas Detectors">
+                                <div class="product-fallback"><i class="fas fa-exclamation-triangle"></i><span>Safety</span></div>
+                            </div>
+                            <div class="product-meta">
+                                <span class="product-name">Hydrocarbon Detectors</span>
+                                <span class="product-cat-tag">Safety</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 05. Specialised Products -->
+                <div class="product-group" data-category="specialised">
+                    <div class="product-group-head reveal">
+                        <div>
+                            <span class="eyebrow">Category // 05</span>
+                            <h2>Specialised Products</h2>
+                        </div>
+                        <span class="product-count">02 Featured Systems</span>
+                    </div>
+
+                    <div class="featured-grid">
+                        <article class="featured-card reveal">
+                            <div class="product-media is-fallback" data-title="NiCore BMS">
+                                <div class="product-fallback">
+                                    <i class="fas fa-battery-full"></i>
+                                    <span>Battery Management System</span>
+                                </div>
+                            </div>
+                            <div class="featured-body">
+                                <div>
+                                    <span class="eyebrow eyebrow-dark">Energy Intelligence</span>
+                                    <h3>NiCore BMS</h3>
+                                    <p>Advanced Battery Management System for optimizing performance and safety.</p>
+                                </div>
+                                <a href="contact.html" class="btn btn-brass btn-sm" style="align-self: flex-start;">Request Datasheet <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="featured-card reveal reveal-delay-1">
+                            <div class="product-media" data-title="Omni Power">
+                                <img src="omni.avif" alt="Omni Power">
+                                <div class="product-fallback">
+                                    <i class="fas fa-charging-station"></i>
+                                    <span>Critical Power Solution</span>
+                                </div>
+                            </div>
+                            <div class="featured-body">
+                                <div>
+                                    <span class="eyebrow eyebrow-emerald">Critical Power</span>
+                                    <h3>Omni Power</h3>
+                                    <p>Versatile power solutions for critical industrial and commercial applications.</p>
+                                </div>
+                                <a href="contact.html" class="btn btn-primary btn-sm" style="align-self: flex-start;">Request Datasheet <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <div>
+                        <span class="eyebrow eyebrow-emerald">Custom Sourcing</span>
+                        <h2>Don't See the Exact Part You Need?</h2>
+                        <p>Send us your tag list, datasheet, or specification and we'll source certified equivalents from global OEMs.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-brass">Send an Inquiry <i class="fas fa-arrow-right"></i></a>
+                        <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM" class="btn btn-ghost"><i class="fas fa-envelope"></i> Email Sales</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
+    <!-- Lightbox Modal -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Product image preview">
+        <div class="lightbox-inner">
+            <img src="" alt="">
+            <div class="lightbox-bar">
+                <span class="lightbox-title">Product Preview</span>
+                <button class="lightbox-close" type="button" aria-label="Close preview"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2025 Effitech Equipment. All Rights Reserved.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Effitech Equipments</span>
+                            <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                        </span>
+                    </a>
+                    <p>Efficient technology and sustainable engineering solutions for Oil &amp; Gas, Petrochemical, Power, and Water industries across the Middle East.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="industry.html">Industries</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sectors</h4>
+                    <ul>
+                        <li><a href="industry.html">Oil &amp; Gas</a></li>
+                        <li><a href="industry.html">Petrochemical</a></li>
+                        <li><a href="industry.html">Power Sector</a></li>
+                        <li><a href="industry.html">Water &amp; Wastewater</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Headquarters</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>OFFICE336-7, PO BOX 18561,<br>CENTER PLAZA, DIP, DUBAI, UAE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0097148259906">0097148259906</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Effitech Equipments Trading L.L.C. All Rights Reserved.</span>
+                <span>API · ATEX · IECEx · ISO Compliant</span>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

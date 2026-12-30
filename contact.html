@@ -3,65 +3,258 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Effitech Equipment</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>Contact Us | Effitech Equipments Trading L.L.C</title>
+    <meta name="description" content="Contact Effitech Equipments Trading L.L.C in DIP, Dubai, UAE. Call 0097148259906 or email SALES@EFFITECHEQUIPMENTS.COM.">
+    <link rel="icon" type="image/png" href="images/Logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Lora:ital,wght@0,400;1,400&family=Raleway:wght@700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="container">
-            <a href="index.html" class="logo">
-    <img src="images/Logo.png" alt="Effitech Equipment Logo">
-    <span>EFFITECH EQUIPMENTS TRADING L.L.C</span>
-</a>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="industry.html">Industries</a></li>
-                <li><a href="products.html">Our Products</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Effitech Equipments Home">
+                <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                <span class="brand-text">
+                    <span class="brand-name">Effitech Equipments</span>
+                    <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="industry.html">Industries</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:0097148259906" class="btn btn-brass btn-sm"><i class="fas fa-phone-alt"></i> Call Us</a>
+                <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
     </header>
 
+    <div class="mobile-nav" aria-label="Mobile Navigation">
+        <ul>
+            <li><a href="index.html">Home <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="about.html">About Us <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="industry.html">Industries <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="products.html">Products <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="contact.html" class="active">Contact <i class="fas fa-arrow-right"></i></a></li>
+        </ul>
+        <div class="mobile-nav-meta">
+            <span><a href="tel:0097148259906">0097148259906</a></span>
+            <span><a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a></span>
+            <span>DIP, Dubai, UAE</span>
+        </div>
+    </div>
+
     <main>
-        <section class="contact-showcase-section">
-            <div class="content-wrapper">
-                <h1>Contact Us</h1>
-                <p class="section-subtitle">We're here to help. Reach out to us via the details below.</p>
-                <div class="details-container">
-                    <div class="detail-box">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h2>Our Location</h2>
-                        <p>
-                            MARWA AL HAYA BUSINESS <br>
-                            CENTER L.L.C, BUSINESS BAY, <br>
-                            DUBAI, UAE.
-                        </p>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <img src="images/industry-bg.jpg" alt="Industrial systems at Effitech">
+            </div>
+            <div class="page-hero-scrim"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="sep">/</span>
+                    <span>Contact</span>
+                </div>
+                <h1>Contact <span class="text-gradient">Us</span></h1>
+                <p>We're here to help. Reach out to our Dubai headquarters for technical inquiries, quotations, or turnkey project support.</p>
+            </div>
+        </section>
+
+        <section class="section section-light dot-grid-light">
+            <div class="container">
+                <div class="contact-cards-grid">
+                    <article class="contact-card reveal">
+                        <div>
+                            <div class="bento-top" style="margin-bottom: 18px;">
+                                <span class="icon-badge"><i class="fas fa-map-marker-alt"></i></span>
+                                <span class="bento-num">01 // HQ</span>
+                            </div>
+                            <h3>Our Location</h3>
+                            <p class="contact-value">
+                                OFFICE336-7, PO BOX 18561,<br>
+                                CENTER PLAZA, DIP,<br>
+                                DUBAI, UAE
+                            </p>
+                        </div>
+                        <div class="contact-card-actions">
+                            <button class="copy-btn" type="button" data-copy="OFFICE336-7, PO BOX 18561, CENTER PLAZA, DIP, DUBAI, UAE">
+                                <i class="far fa-copy"></i> Copy Address
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="contact-card reveal reveal-delay-1">
+                        <div>
+                            <div class="bento-top" style="margin-bottom: 18px;">
+                                <span class="icon-badge"><i class="fas fa-phone-alt"></i></span>
+                                <span class="bento-num">02 // PHONE</span>
+                            </div>
+                            <h3>Call Us</h3>
+                            <p class="contact-value">
+                                <a href="tel:0097148259906">0097148259906</a>
+                            </p>
+                        </div>
+                        <div class="contact-card-actions">
+                            <button class="copy-btn" type="button" data-copy="0097148259906">
+                                <i class="far fa-copy"></i> Copy Number
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="contact-card reveal reveal-delay-2">
+                        <div>
+                            <div class="bento-top" style="margin-bottom: 18px;">
+                                <span class="icon-badge"><i class="fas fa-paper-plane"></i></span>
+                                <span class="bento-num">03 // EMAIL</span>
+                            </div>
+                            <h3>Email Us</h3>
+                            <p class="contact-value">
+                                <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a>
+                            </p>
+                        </div>
+                        <div class="contact-card-actions">
+                            <button class="copy-btn" type="button" data-copy="SALES@EFFITECHEQUIPMENTS.COM">
+                                <i class="far fa-copy"></i> Copy Email
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Interactive Inquiry Composer -->
+                <div class="inquiry-panel reveal">
+                    <div class="inquiry-aside">
+                        <div>
+                            <span class="eyebrow eyebrow-dark">Project Inquiry</span>
+                            <h2>Draft Your Request in Seconds</h2>
+                            <p>Fill out your project details below to compose a pre-formatted email directly to our sales &amp; engineering desk.</p>
+                        </div>
+
+                        <div class="inquiry-specs">
+                            <div class="inquiry-spec-row">
+                                <i class="fas fa-clock"></i>
+                                <span>Responsive timelines &amp; clear documentation</span>
+                            </div>
+                            <div class="inquiry-spec-row">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>API, ATEX, IECEx &amp; ISO compliant sourcing</span>
+                            </div>
+                            <div class="inquiry-spec-row">
+                                <i class="fas fa-map-pin"></i>
+                                <span>Serving UAE &amp; the wider Middle East</span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="detail-box">
-                        <i class="fas fa-paper-plane"></i>
-                        <h2>Email Us</h2>
-                        <p>
-                            <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a>
-                        </p>
-                    </div>
+
+                    <form id="inquiry-form" class="inquiry-form">
+                        <div class="field">
+                            <label for="inq-name">Your Name</label>
+                            <input type="text" id="inq-name" placeholder="Full name" required>
+                        </div>
+                        <div class="field">
+                            <label for="inq-company">Company</label>
+                            <input type="text" id="inq-company" placeholder="Organization name">
+                        </div>
+                        <div class="field field-full">
+                            <label for="inq-sector">Sector / Product Category</label>
+                            <select id="inq-sector">
+                                <option value="Oil &amp; Gas">Oil &amp; Gas</option>
+                                <option value="Petrochemical">Petrochemical</option>
+                                <option value="Power Sector">Power Sector</option>
+                                <option value="Water &amp; Wastewater">Water &amp; Wastewater</option>
+                                <option value="Mechanical Products">Mechanical Products</option>
+                                <option value="Electrical Products">Electrical Products</option>
+                                <option value="Instrumentation Products">Instrumentation Products</option>
+                                <option value="Specialised Products">Specialised Products (NiCore BMS / Omni Power)</option>
+                            </select>
+                        </div>
+                        <div class="field field-full">
+                            <label for="inq-message">Project Details</label>
+                            <textarea id="inq-message" placeholder="Tell us about your site requirements, specifications, or quantities..." required></textarea>
+                        </div>
+                        <div class="field field-full" style="flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+                            <button type="submit" class="btn btn-primary">Compose Email <i class="fas fa-paper-plane"></i></button>
+                            <span class="form-note">Opens your email app addressed to SALES@EFFITECHEQUIPMENTS.COM</span>
+                        </div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2025 Effitech Equipment. All Rights Reserved.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Effitech Equipments</span>
+                            <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                        </span>
+                    </a>
+                    <p>Efficient technology and sustainable engineering solutions for Oil &amp; Gas, Petrochemical, Power, and Water industries across the Middle East.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="industry.html">Industries</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sectors</h4>
+                    <ul>
+                        <li><a href="industry.html">Oil &amp; Gas</a></li>
+                        <li><a href="industry.html">Petrochemical</a></li>
+                        <li><a href="industry.html">Power Sector</a></li>
+                        <li><a href="industry.html">Water &amp; Wastewater</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Headquarters</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>OFFICE336-7, PO BOX 18561,<br>CENTER PLAZA, DIP, DUBAI, UAE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0097148259906">0097148259906</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Effitech Equipments Trading L.L.C. All Rights Reserved.</span>
+                <span>API · ATEX · IECEx · ISO Compliant</span>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

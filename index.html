@@ -3,78 +3,575 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Effitech Equipment | Welcome</title>
+    <title>Effitech Equipments Trading L.L.C | Efficient Technology, Sustainable Solutions</title>
+    <meta name="description" content="UAE-based technical solution partner delivering electrical, mechanical, and instrumentation engineering across Oil & Gas, Petrochemical, Power, and Water sectors.">
+    <link rel="icon" type="image/png" href="images/Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="style.css">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:ital,wght@0,400;1,400&family=Raleway:wght@700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:ital,wght@0,400;1,400&family=Raleway:wght@700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
-    <header>
-        <nav class="container">
-            <a href="index.html" class="logo">
-    <img src="images/Logo.png" alt="Effitech Equipment Logo">
-    <span>EFFITECH EQUIPMENTS TRADING L.L.C</span>
-</a>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="industry.html">Industries</a></li>
-                <li><a href="products.html">Our Products</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Effitech Equipments Home">
+                <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                <span class="brand-text">
+                    <span class="brand-name">Effitech Equipments</span>
+                    <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="industry.html">Industries</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-brass btn-sm">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
     </header>
 
+    <div class="mobile-nav" aria-label="Mobile Navigation">
+        <ul>
+            <li><a href="index.html" class="active">Home <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="about.html">About Us <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="industry.html">Industries <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="products.html">Products <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="contact.html">Contact <i class="fas fa-arrow-right"></i></a></li>
+        </ul>
+        <div class="mobile-nav-meta">
+            <span><a href="tel:0097148259906">0097148259906</a></span>
+            <span><a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a></span>
+            <span>DIP, Dubai, UAE</span>
+        </div>
+    </div>
+
     <main>
+        <!-- Cinematic Hero -->
         <section class="hero">
-            
-            <img src="images/home.png" alt="Engineers looking over an industrial complex at sunset">
-
-            <div class="hero-text">
-                <h1>Efficient Technology,<br>Sustainable Solutions</h1>
-                <a href="#promises" class="cta-button">Learn More</a>
+            <div class="hero-media">
+                <img src="images/hero-bg.jpg" alt="Modern sustainable industrial energy facility illuminated at twilight">
             </div>
-        </section>
+            <div class="hero-scrim"></div>
+            <div class="hero-glow"></div>
 
-        <section id="promises" class="promises-section">
-            <div class="container">
-                <h2>Our Promise</h2>
-                <p class="section-subtitle">
-                    At Effitech Equipment, we’re not just traders—we’re technical solution partners.
-                    Every client, every site, every problem is unique. And that’s exactly how we build our solutions.
-                </p>
-                <div class="promises-grid">
-                    <div class="promise-card">
-                        <p>We start with the challenge and build a solution, not the other way around.</p>
+            <div class="hero-content">
+                <div class="container hero-layout">
+                    <div class="hero-copy">
+                        <div class="status-pill">
+                            <span class="status-dot"></span>
+                            <span>UAE &amp; Middle East · Technical Solution Partner</span>
+                        </div>
+                        <h1>
+                            Efficient Technology.<br>
+                            <span class="text-gradient">Sustainable Solutions.</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            We are not just traders — we are technical solution partners. From concept to commissioning,
+                            we engineer compliant electrical, mechanical, and instrumentation systems tailored to every site.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="products.html" class="btn btn-primary">Explore Catalogue <i class="fas fa-arrow-right"></i></a>
+                            <a href="contact.html" class="btn btn-ghost">Request a Quote <i class="fas fa-paper-plane"></i></a>
+                        </div>
                     </div>
-                    <div class="promise-card">
-                        <p>From concept to commissioning, every system is adapted to your exact requirements.</p>
+
+                    <aside class="hero-card" aria-label="Product divisions quick access">
+                        <div class="hero-card-head">
+                            <span class="hero-card-title">Supply Divisions</span>
+                            <span class="status-dot" aria-hidden="true"></span>
+                        </div>
+                        <div class="hero-card-list">
+                            <a href="products.html" class="hero-card-link">
+                                <span class="hero-card-link-left"><i class="fas fa-cog"></i>Mechanical</span>
+                                <span class="hero-card-count">06</span>
+                            </a>
+                            <a href="products.html" class="hero-card-link">
+                                <span class="hero-card-link-left"><i class="fas fa-bolt"></i>Electrical</span>
+                                <span class="hero-card-count">08</span>
+                            </a>
+                            <a href="products.html" class="hero-card-link">
+                                <span class="hero-card-link-left"><i class="fas fa-tachometer-alt"></i>Instrumentation</span>
+                                <span class="hero-card-count">12</span>
+                            </a>
+                            <a href="products.html" class="hero-card-link">
+                                <span class="hero-card-link-left"><i class="fas fa-fire-extinguisher"></i>Fire &amp; Gas Safety</span>
+                                <span class="hero-card-count">03</span>
+                            </a>
+                        </div>
+                        <a href="products.html" class="hero-card-foot">
+                            <span>View All 31 Products</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </aside>
+                </div>
+            </div>
+
+            <div class="hero-specs">
+                <div class="container hero-specs-grid">
+                    <div class="spec-item">
+                        <div class="spec-value">31<span>+</span></div>
+                        <div class="spec-label">Engineered Products</div>
                     </div>
-                    <div class="promise-card">
-                        <p>Strong capabilities in electrical, mechanical, and instrumentation systems.</p>
+                    <div class="spec-item">
+                        <div class="spec-value">04</div>
+                        <div class="spec-label">Core Industrial Sectors</div>
                     </div>
-                    <div class="promise-card">
-                        <p>Responsive service with clear timelines, thorough documentation, and technical accountability.</p>
+                    <div class="spec-item">
+                        <div class="spec-value">API<span> · </span>ATEX</div>
+                        <div class="spec-label">IECEx &amp; ISO Compliant Supply</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-value">DIP<span> · </span>UAE</div>
+                        <div class="spec-label">Headquartered in Dubai</div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Infinite Marquee Ticker -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <div class="ticker-group">
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Oil &amp; Gas</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Petrochemical</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Power Generation</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Water &amp; Wastewater</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>API Certified</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>ATEX Compliant</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>IECEx Approved</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>ISO Standards</span>
+                </div>
+                <div class="ticker-group">
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Oil &amp; Gas</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Petrochemical</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Power Generation</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>Water &amp; Wastewater</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>API Certified</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>ATEX Compliant</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>IECEx Approved</span>
+                    <span class="ticker-item"><i class="fas fa-diamond"></i>ISO Standards</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Promise Bento Grid -->
+        <section id="promises" class="section section-light dot-grid-light">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <span class="eyebrow">Our Promise</span>
+                    <h2 class="section-title">Built Around Your Challenge</h2>
+                    <p class="section-lead">
+                        At Effitech Equipments, every client, every site, and every problem is unique.
+                        And that is exactly how we engineer our solutions.
+                    </p>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card bento-card-accent reveal">
+                        <div class="bento-top">
+                            <span class="bento-num">01 // APPROACH</span>
+                            <span class="icon-badge icon-badge-dark"><i class="fas fa-compass-drafting"></i></span>
+                        </div>
+                        <div>
+                            <h3>Challenge-First Engineering</h3>
+                            <p>We start with the challenge and build a solution, not the other way around.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card reveal reveal-delay-1">
+                        <div class="bento-top">
+                            <span class="bento-num">02 // LIFECYCLE</span>
+                            <span class="icon-badge"><i class="fas fa-sliders-h"></i></span>
+                        </div>
+                        <div>
+                            <h3>Concept to Commissioning</h3>
+                            <p>From concept to commissioning, every system is adapted to your exact requirements.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <div class="bento-top">
+                            <span class="bento-num">03 // EXPERTISE</span>
+                            <span class="icon-badge"><i class="fas fa-microchip"></i></span>
+                        </div>
+                        <div>
+                            <h3>Multi-Discipline Capability</h3>
+                            <p>Strong capabilities in electrical, mechanical, and instrumentation systems.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card bento-card-accent reveal reveal-delay-1">
+                        <div class="bento-top">
+                            <span class="bento-num">04 // RELIABILITY</span>
+                            <span class="icon-badge icon-badge-dark"><i class="fas fa-clipboard-check"></i></span>
+                        </div>
+                        <div>
+                            <h3>Total Technical Accountability</h3>
+                            <p>Responsive service with clear timelines, thorough documentation, and technical accountability.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Sectors Preview (Dark Blueprint Section) -->
+        <section class="section section-dark blueprint-grid">
+            <div class="container">
+                <div class="showcase-head reveal">
+                    <div class="section-header">
+                        <span class="eyebrow eyebrow-dark">Core Sectors</span>
+                        <h2 class="section-title">Powering Critical <span class="text-gradient">Infrastructure</span></h2>
+                        <p class="section-lead">
+                            Serving leading operators across the Middle East with robust, certified equipment built for the world's most demanding environments.
+                        </p>
+                    </div>
+                    <a href="industry.html" class="btn btn-ghost">All Sectors <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="sectors-preview-grid">
+                    <a href="industry.html" class="sector-tile reveal">
+                        <img src="images/sector-oil-gas.jpg" alt="" class="sector-tile-bg" aria-hidden="true">
+                        <div>
+                            <div class="sector-tile-head">
+                                <span class="sector-tile-icon"><i class="fa-solid fa-gas-pump"></i></span>
+                                <span class="sector-tile-index">01</span>
+                            </div>
+                            <h3>Oil &amp; Gas</h3>
+                            <p>Upstream, midstream, and downstream equipment engineered for performance and safety compliance.</p>
+                        </div>
+                        <span class="sector-tile-link">Explore Sector <i class="fas fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="industry.html" class="sector-tile reveal reveal-delay-1">
+                        <img src="images/sector-petrochemical.jpg" alt="" class="sector-tile-bg" aria-hidden="true">
+                        <div>
+                            <div class="sector-tile-head">
+                                <span class="sector-tile-icon"><i class="fa-solid fa-flask-vial"></i></span>
+                                <span class="sector-tile-index">02</span>
+                            </div>
+                            <h3>Petrochemical</h3>
+                            <p>High-performance systems for complex chemical processing and refinery reliability.</p>
+                        </div>
+                        <span class="sector-tile-link">Explore Sector <i class="fas fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="industry.html" class="sector-tile reveal reveal-delay-2">
+                        <img src="images/sector-power.jpg" alt="" class="sector-tile-bg" aria-hidden="true">
+                        <div>
+                            <div class="sector-tile-head">
+                                <span class="sector-tile-icon"><i class="fa-solid fa-bolt"></i></span>
+                                <span class="sector-tile-index">03</span>
+                            </div>
+                            <h3>Power Sector</h3>
+                            <p>Critical components supporting conventional generation and renewable energy distribution.</p>
+                        </div>
+                        <span class="sector-tile-link">Explore Sector <i class="fas fa-arrow-right"></i></span>
+                    </a>
+
+                    <a href="industry.html" class="sector-tile reveal reveal-delay-3">
+                        <img src="images/sector-water.jpg" alt="" class="sector-tile-bg" aria-hidden="true">
+                        <div>
+                            <div class="sector-tile-head">
+                                <span class="sector-tile-icon"><i class="fa-solid fa-droplet"></i></span>
+                                <span class="sector-tile-index">04</span>
+                            </div>
+                            <h3>Water &amp; Wastewater</h3>
+                            <p>Specialized instrumentation and mechanical systems for treatment and distribution networks.</p>
+                        </div>
+                        <span class="sector-tile-link">Explore Sector <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Showcase (Real OEM Hardware) -->
+        <section class="section section-light dot-grid-light">
+            <div class="container">
+                <div class="showcase-head reveal">
+                    <div class="section-header">
+                        <span class="eyebrow">OEM Equipment</span>
+                        <h2 class="section-title">Featured Products</h2>
+                        <p class="section-lead">Certified hardware sourced from globally recognized manufacturers — ready to integrate into your facility.</p>
+                    </div>
+                    <a href="products.html" class="btn btn-outline-dark">View All 31 Products <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="product-gallery-grid grid-3">
+                    <a href="products.html" class="product-tile reveal">
+                        <div class="product-media product-media-light">
+                            <img src="images/product-memoryseal-ball-valve.png" alt="MemorySeal UB Ball Valve">
+                        </div>
+                        <div class="product-meta">
+                            <span class="product-name">MemorySeal UB Ball Valve</span>
+                            <span class="product-cat-tag">Mechanical</span>
+                        </div>
+                    </a>
+
+                    <a href="products.html" class="product-tile reveal reveal-delay-1">
+                        <div class="product-media product-media-light">
+                            <img src="images/power-transformer.png" alt="Industrial Power Transformer">
+                        </div>
+                        <div class="product-meta">
+                            <span class="product-name">Power Transformer</span>
+                            <span class="product-cat-tag">Electrical</span>
+                        </div>
+                    </a>
+
+                    <a href="products.html" class="product-tile reveal reveal-delay-2">
+                        <div class="product-media product-media-light">
+                            <img src="images/product-ejb4-enclosure.png" alt="EJB-4 Explosion-Proof Enclosure">
+                        </div>
+                        <div class="product-meta">
+                            <span class="product-name">EJB-4 Enclosure</span>
+                            <span class="product-cat-tag">ATEX / IECEx</span>
+                        </div>
+                    </a>
+
+                    <a href="products.html" class="product-tile reveal">
+                        <div class="product-media product-media-light">
+                            <img src="images/product-process-transmitter.png" alt="Process Transmitters">
+                        </div>
+                        <div class="product-meta">
+                            <span class="product-name">Process Transmitters</span>
+                            <span class="product-cat-tag">Instrumentation</span>
+                        </div>
+                    </a>
+
+                    <a href="products.html" class="product-tile reveal reveal-delay-1">
+                        <div class="product-media product-media-light">
+                            <img src="images/product-magnetic-level-gauge.png" alt="Magnetic Level Gauge">
+                        </div>
+                        <div class="product-meta">
+                            <span class="product-name">Magnetic Level Gauge</span>
+                            <span class="product-cat-tag">Instrumentation</span>
+                        </div>
+                    </a>
+
+                    <a href="products.html" class="product-tile reveal reveal-delay-2">
+                        <div class="product-media product-media-light">
+                            <img src="images/product-flow-meter.png" alt="Electromagnetic Flow Meter">
+                        </div>
+                        <div class="product-meta">
+                            <span class="product-name">Electromagnetic Flow Meter</span>
+                            <span class="product-cat-tag">Instrumentation</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Disciplines Split Showcase -->
+        <section class="section section-white">
+            <div class="container split-grid">
+                <div class="reveal">
+                    <span class="eyebrow">Integrated Disciplines</span>
+                    <h2 class="section-title">Precision Across Every System</h2>
+                    <p class="section-lead">
+                        We bridge procurement and engineering execution, sourcing certified OEM hardware and integrating it cleanly into your operations.
+                    </p>
+
+                    <div class="discipline-list">
+                        <div class="discipline-row">
+                            <span class="discipline-num">01</span>
+                            <div>
+                                <h4>Mechanical Systems</h4>
+                                <p>Industrial valves, ball &amp; control valves, PSVs, pressure regulators, and heavy-duty fittings.</p>
+                            </div>
+                        </div>
+                        <div class="discipline-row">
+                            <span class="discipline-num">02</span>
+                            <div>
+                                <h4>Electrical Systems</h4>
+                                <p>Transformers, switchgear, explosion-proof enclosures, cables, glands, and cable trays.</p>
+                            </div>
+                        </div>
+                        <div class="discipline-row">
+                            <span class="discipline-num">03</span>
+                            <div>
+                                <h4>Instrumentation, Analytical &amp; Safety</h4>
+                                <p>Transmitters, flow meters, gas &amp; liquid analyzers, flame detectors, and hydrocarbon detection.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 34px; display: flex; flex-wrap: wrap; gap: 14px;">
+                        <a href="about.html" class="btn btn-primary">About Effitech <i class="fas fa-arrow-right"></i></a>
+                        <a href="contact.html" class="btn btn-outline-dark">Talk to an Engineer</a>
+                    </div>
+                </div>
+
+                <div class="framed-visual reveal reveal-delay-1">
+                    <div class="framed-image">
+                        <img src="images/about-ops.jpg" alt="Engineer inspecting stainless steel process valves and instrumentation">
+                        <div class="visual-caption">
+                            <div>
+                                <div class="visual-caption-title">Turnkey Engineering Supply</div>
+                                <div class="visual-caption-meta">OEM Certified · Full Documentation</div>
+                            </div>
+                            <i class="fas fa-shield-alt text-brass" style="font-size: 1.4rem;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specialised Systems & Compliance Strip -->
+        <section class="section section-dark blueprint-grid">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <span class="eyebrow eyebrow-dark">Specialised Systems</span>
+                    <h2 class="section-title">Built for <span class="text-gradient">Critical Power</span></h2>
+                    <p class="section-lead">Flagship energy management and power solutions engineered for high-reliability industrial and commercial sites.</p>
+                </div>
+
+                <div class="featured-grid">
+                    <article class="featured-card reveal">
+                        <div class="product-media is-fallback" data-title="NiCore BMS">
+                            <div class="product-fallback">
+                                <i class="fas fa-battery-full"></i>
+                                <span>Battery Management System</span>
+                            </div>
+                        </div>
+                        <div class="featured-body">
+                            <div>
+                                <span class="eyebrow eyebrow-dark">Energy Intelligence</span>
+                                <h3>NiCore BMS</h3>
+                                <p>Advanced Battery Management System for optimizing performance and safety.</p>
+                            </div>
+                            <a href="contact.html" class="btn btn-brass btn-sm" style="align-self: flex-start;">Request Datasheet <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="featured-card reveal reveal-delay-1">
+                        <div class="product-media" data-title="Omni Power">
+                            <img src="omni.avif" alt="Omni Power">
+                            <div class="product-fallback">
+                                <i class="fas fa-charging-station"></i>
+                                <span>Critical Power Solution</span>
+                            </div>
+                        </div>
+                        <div class="featured-body">
+                            <div>
+                                <span class="eyebrow eyebrow-emerald">Critical Power</span>
+                                <h3>Omni Power</h3>
+                                <p>Versatile power solutions for critical industrial and commercial applications.</p>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary btn-sm" style="align-self: flex-start;">Request Datasheet <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="compliance-strip">
+                    <div class="standard-box reveal">
+                        <div class="standard-code">API</div>
+                        <div class="standard-desc">Petroleum &amp; Gas Equipment</div>
+                    </div>
+                    <div class="standard-box reveal reveal-delay-1">
+                        <div class="standard-code">ATEX</div>
+                        <div class="standard-desc">Hazardous Area Protection</div>
+                    </div>
+                    <div class="standard-box reveal reveal-delay-2">
+                        <div class="standard-code">IECEx</div>
+                        <div class="standard-desc">Explosive Atmospheres</div>
+                    </div>
+                    <div class="standard-box reveal reveal-delay-3">
+                        <div class="standard-code">ISO</div>
+                        <div class="standard-desc">Quality Management Systems</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Band -->
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <div>
+                        <span class="eyebrow eyebrow-emerald">Start a Conversation</span>
+                        <h2>Ready to Engineer Your Next Solution?</h2>
+                        <p>Speak directly with our Dubai team for technical specifications, product sourcing, or turnkey project support.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-brass">Contact Our Team <i class="fas fa-arrow-right"></i></a>
+                        <a href="tel:0097148259906" class="btn btn-ghost"><i class="fas fa-phone-alt"></i> 0097148259906</a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2025 Effitech Equipment. All Rights Reserved.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Effitech Equipments</span>
+                            <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                        </span>
+                    </a>
+                    <p>Efficient technology and sustainable engineering solutions for Oil &amp; Gas, Petrochemical, Power, and Water industries across the Middle East.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="industry.html">Industries</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sectors</h4>
+                    <ul>
+                        <li><a href="industry.html">Oil &amp; Gas</a></li>
+                        <li><a href="industry.html">Petrochemical</a></li>
+                        <li><a href="industry.html">Power Sector</a></li>
+                        <li><a href="industry.html">Water &amp; Wastewater</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Headquarters</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>OFFICE336-7, PO BOX 18561,<br>CENTER PLAZA, DIP, DUBAI, UAE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0097148259906">0097148259906</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Effitech Equipments Trading L.L.C. All Rights Reserved.</span>
+                <span>API · ATEX · IECEx · ISO Compliant</span>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

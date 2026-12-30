@@ -3,96 +3,280 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Effitech Equipment</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>About Us | Effitech Equipments Trading L.L.C</title>
+    <meta name="description" content="Learn about Effitech Equipments Trading L.L.C — our engineering philosophy, turnkey capabilities, and commitment to certified industrial solutions in the UAE.">
+    <link rel="icon" type="image/png" href="images/Logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:ital,wght@0,400;1,400&family=Oswald:wght@500&family=Raleway:wght@700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="container">
-           <a href="index.html" class="logo">
-    <img src="images/Logo.png" alt="Effitech Equipment Logo">
-    <span>EFFITECH EQUIPMENTS TRADING L.L.C</span>
-</a>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="industry.html">Industries</a></li>
-                <li><a href="products.html">Our Products</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Effitech Equipments Home">
+                <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                <span class="brand-text">
+                    <span class="brand-name">Effitech Equipments</span>
+                    <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="industry.html">Industries</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-brass btn-sm">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
     </header>
 
-<main>
-    <section class="about-hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content container">
-            <h1>About Effitech Equipment</h1>
-            <p class="hero-subtitle">Your Partner in Efficient Technical Solutions</p>
+    <div class="mobile-nav" aria-label="Mobile Navigation">
+        <ul>
+            <li><a href="index.html">Home <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="about.html" class="active">About Us <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="industry.html">Industries <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="products.html">Products <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="contact.html">Contact <i class="fas fa-arrow-right"></i></a></li>
+        </ul>
+        <div class="mobile-nav-meta">
+            <span><a href="tel:0097148259906">0097148259906</a></span>
+            <span><a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a></span>
+            <span>DIP, Dubai, UAE</span>
         </div>
-    </section>
+    </div>
 
-    <section class="who-we-are">
-        <div class="container">
-            <div class="grid-container">
-                <div class="text-content polished-text">
-                    <h2>Who We Are</h2>
-                    <p>The name Effitech Equipment is born from our core philosophy: <strong>Efficient Technology</strong>. This principle guides our commitment to delivering innovative and effective technical solutions that drive success for every client.</p>
-                    <p>Headquartered in the UAE, we proudly serve leading companies across the vital Oil & Gas and Water sectors throughout the Middle East. Our primary focus extends beyond traditional product trading; we deliver comprehensive, turnkey solutions meticulously tailored to the unique operational needs of our clients.</p>
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <img src="images/industry-bg.jpg" alt="Precision industrial manifolds and switchgear">
+            </div>
+            <div class="page-hero-scrim"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="sep">/</span>
+                    <span>About Us</span>
                 </div>
-                <div class="image-content">
-                    <img src="images/who.png" alt="An engineer using a tablet on an industrial site">
+                <h1>About <span class="text-gradient">Effitech</span></h1>
+                <p>Your partner in efficient technical solutions — combining deep domain engineering with globally recognized industrial equipment supply.</p>
+            </div>
+        </section>
+
+        <!-- Who We Are Split Section -->
+        <section class="section section-white">
+            <div class="container split-grid">
+                <div class="reveal">
+                    <span class="eyebrow">Who We Are</span>
+                    <h2 class="section-title">Born From Efficient Technology</h2>
+                    <p class="section-lead" style="margin-bottom: 18px;">
+                        The name Effitech Equipment is born from our core philosophy: <strong style="color: var(--ink);">Efficient Technology</strong>.
+                        This principle guides our commitment to delivering innovative and effective technical solutions that drive success for every client.
+                    </p>
+                    <p class="section-lead">
+                        Headquartered in the UAE, we proudly serve leading companies across the vital Oil &amp; Gas and Water sectors throughout the Middle East.
+                        Our primary focus extends beyond traditional product trading; we deliver comprehensive, turnkey solutions meticulously tailored to the unique operational needs of our clients.
+                    </p>
+
+                    <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px;">
+                        <a href="industry.html" class="btn btn-primary">Our Industries <i class="fas fa-arrow-right"></i></a>
+                        <a href="contact.html" class="btn btn-outline-dark">Speak With Us</a>
+                    </div>
+                </div>
+
+                <div class="framed-visual reveal reveal-delay-1">
+                    <div class="framed-image">
+                        <img src="images/about-ops.jpg" alt="An engineer using a tablet on an industrial site">
+                        <div class="visual-caption">
+                            <div>
+                                <div class="visual-caption-title">UAE Headquarters</div>
+                                <div class="visual-caption-meta">Serving the Middle East</div>
+                            </div>
+                            <i class="fas fa-globe text-brass" style="font-size: 1.4rem;"></i>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="our-capabilities">
-        <div class="container">
-            <h2>Our Capabilities</h2>
-            <div class="capabilities-grid">
-                <div class="capability-card">
-                    <div class="card-icon"><i class="fas fa-layer-group"></i></div>
-                    <h3>Comprehensive Product Supply</h3>
-                    <p>We supply and support a wide range of products for upstream, midstream, and downstream operations—including offshore platforms, refineries, and petrochemical plants.</p>
+        <!-- Our Capabilities -->
+        <section class="section section-light dot-grid-light">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <span class="eyebrow">Our Capabilities</span>
+                    <h2 class="section-title">Engineered End to End</h2>
+                    <p class="section-lead">
+                        From OEM sourcing and design consultation to installation, commissioning, and rapid-response support.
+                    </p>
                 </div>
-                <div class="capability-card">
-                    <div class="card-icon"><i class="fas fa-users-cog"></i></div>
-                    <h3>Expert Engineering Team</h3>
-                    <p>Our team holds deep domain knowledge in process control, automation, and fluid handling, ensuring clients receive the most suitable and cost-effective solutions.</p>
-                </div>
-                <div class="capability-card">
-                    <div class="card-icon"><i class="fas fa-cogs"></i></div>
-                    <h3>End-to-End Project Management</h3>
-                    <p>From design and procurement to installation and commissioning, we offer complete end-to-end solutions for electrical, mechanical, and instrumentation systems.</p>
-                </div>
-                <div class="capability-card">
-                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3>Certified & Compliant Equipment</h3>
-                    <p>We source and supply certified, industry-approved equipment from globally recognized OEMs, ensuring full compliance with API, ATEX, IECEx, and ISO standards.</p>
-                </div>
-                <div class="capability-card">
-                    <div class="card-icon"><i class="fas fa-handshake"></i></div>
-                    <h3>Long-Term Client Support</h3>
-                    <p>We are committed to building long-term client relationships through ongoing maintenance, technical training, and rapid-response support services.</p>
+
+                <div class="capabilities-grid">
+                    <article class="cap-card cap-card-wide reveal">
+                        <div class="bento-top" style="margin-bottom: 12px;">
+                            <span class="bento-num" style="color: var(--brass-bright);">01 // SUPPLY CHAIN</span>
+                            <span class="icon-badge icon-badge-dark"><i class="fas fa-layer-group"></i></span>
+                        </div>
+                        <h3>Comprehensive Product Supply</h3>
+                        <p>We supply and support a wide range of products for upstream, midstream, and downstream operations — including offshore platforms, refineries, and petrochemical plants.</p>
+                    </article>
+
+                    <article class="cap-card reveal reveal-delay-1">
+                        <div class="bento-top" style="margin-bottom: 12px;">
+                            <span class="bento-num">02 // ENGINEERING</span>
+                            <span class="icon-badge"><i class="fas fa-users-cog"></i></span>
+                        </div>
+                        <h3>Expert Engineering Team</h3>
+                        <p>Deep domain knowledge in process control, automation, and fluid handling ensures clients receive the most suitable and cost-effective solutions.</p>
+                    </article>
+
+                    <article class="cap-card reveal">
+                        <div class="bento-top" style="margin-bottom: 12px;">
+                            <span class="bento-num">03 // EXECUTION</span>
+                            <span class="icon-badge"><i class="fas fa-cogs"></i></span>
+                        </div>
+                        <h3>End-to-End Project Management</h3>
+                        <p>From design and procurement to installation and commissioning, we offer complete end-to-end solutions for electrical, mechanical, and instrumentation systems.</p>
+                    </article>
+
+                    <article class="cap-card reveal reveal-delay-1">
+                        <div class="bento-top" style="margin-bottom: 12px;">
+                            <span class="bento-num">04 // COMPLIANCE</span>
+                            <span class="icon-badge"><i class="fas fa-shield-alt"></i></span>
+                        </div>
+                        <h3>Certified &amp; Compliant Equipment</h3>
+                        <p>We source and supply certified, industry-approved equipment from globally recognized OEMs, ensuring full compliance with API, ATEX, IECEx, and ISO standards.</p>
+                    </article>
+
+                    <article class="cap-card reveal reveal-delay-2">
+                        <div class="bento-top" style="margin-bottom: 12px;">
+                            <span class="bento-num">05 // PARTNERSHIP</span>
+                            <span class="icon-badge"><i class="fas fa-handshake"></i></span>
+                        </div>
+                        <h3>Long-Term Client Support</h3>
+                        <p>Committed to building lasting client relationships through ongoing maintenance, technical training, and rapid-response support services.</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
-</main>
+        </section>
 
-    <footer>
+        <!-- Compliance Standards Band -->
+        <section class="section section-dark blueprint-grid">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <span class="eyebrow eyebrow-dark">Quality Assurance</span>
+                    <h2 class="section-title">Global <span class="text-gradient">Compliance</span> Standards</h2>
+                    <p class="section-lead">Every supplied component is backed by full certification and documentation from trusted OEM partners.</p>
+                </div>
+
+                <div class="standards-grid">
+                    <div class="standard-box reveal">
+                        <div class="standard-code">API</div>
+                        <div class="standard-desc">Petroleum &amp; Gas Equipment</div>
+                    </div>
+                    <div class="standard-box reveal reveal-delay-1">
+                        <div class="standard-code">ATEX</div>
+                        <div class="standard-desc">Hazardous Area Protection</div>
+                    </div>
+                    <div class="standard-box reveal reveal-delay-2">
+                        <div class="standard-code">IECEx</div>
+                        <div class="standard-desc">Explosive Atmospheres</div>
+                    </div>
+                    <div class="standard-box reveal reveal-delay-3">
+                        <div class="standard-code">ISO</div>
+                        <div class="standard-desc">Quality Management Systems</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <div>
+                        <span class="eyebrow eyebrow-emerald">Partner With Us</span>
+                        <h2>Looking for a Reliable Technical Partner?</h2>
+                        <p>Share your project requirements with our Dubai office and receive a prompt, engineered response.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-brass">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                        <a href="products.html" class="btn btn-ghost">View Products</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2025 Effitech Equipment. All Rights Reserved.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <span class="brand-mark"><img src="images/Logo.png" alt="Effitech Equipment Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Effitech Equipments</span>
+                            <span class="brand-sub">Trading L.L.C · Dubai, UAE</span>
+                        </span>
+                    </a>
+                    <p>Efficient technology and sustainable engineering solutions for Oil &amp; Gas, Petrochemical, Power, and Water industries across the Middle East.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="industry.html">Industries</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sectors</h4>
+                    <ul>
+                        <li><a href="industry.html">Oil &amp; Gas</a></li>
+                        <li><a href="industry.html">Petrochemical</a></li>
+                        <li><a href="industry.html">Power Sector</a></li>
+                        <li><a href="industry.html">Water &amp; Wastewater</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Headquarters</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>OFFICE336-7, PO BOX 18561,<br>CENTER PLAZA, DIP, DUBAI, UAE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0097148259906">0097148259906</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:SALES@EFFITECHEQUIPMENTS.COM">SALES@EFFITECHEQUIPMENTS.COM</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Effitech Equipments Trading L.L.C. All Rights Reserved.</span>
+                <span>API · ATEX · IECEx · ISO Compliant</span>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
